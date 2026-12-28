@@ -28,3 +28,5 @@ Credit should be like:
 (RR)
 (RC)
 (U)
+
+[<img width="200" alt="support_me_on_kofi_badge_beige" src="https://github.com/user-attachments/assets/bad44062-7ab0-4d4d-abb1-307ba975846d" />](https://ko-fi.com/johakovi/tip)
