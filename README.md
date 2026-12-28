@@ -1,7 +1,7 @@
 # Engine-sounds
 
 Collection of engine sounds for game use
-### Use of this material are licensed unde [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+### Use of this material are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 
 ## Audio table
 
