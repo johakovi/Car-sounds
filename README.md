@@ -12,10 +12,16 @@ Credit should be like:
 | :--- | :---: |
 | 1. **(FL) Front left** audio source and one meter from the car<br>2. **(FR) Front right** audio source and one meter from the car<br>3. **(RL) Rear left** audio source and one meter from the car<br>4. **(RR) Rear right** audio source and one meter from the car<br>5. **(RC) Rear center** audio source and one meter from the car<br>6. **(U) Under the bonnet** audio source | <img width="450" alt="ResizedImage_2026-12-28_14-20-09_1307" src="https://github.com/user-attachments/assets/36fea4aa-9f84-4e7b-b267-2cbc23c75936" /> |
 
+## Cars list
+- [Mini Cooper S Clubman (N14 engine)](https://github.com/johakovi/Engine-sounds/tree/main#mini-cooper-s-clubman-n14-engine)
+- BMW 3-series (Diesel) (SOON)
+- Suzuki Alto (Gasoline) (SOON)
+
+
 ## Mini Cooper S Clubman (N14 engine)
 
 
-This car has double exhaust port, turbocharger and performance exhaust system.
+This car has inline 4 engine, double exhaust port, turbocharger and performance exhaust system.
 There wasn't any noticable differences for an audio from right to left side, that's why sounds were recorded only left side and under the bonnet. Sounds were recorded from the ground about 0,5 meter and under the bonnet recorder was lied down on the windshield.
 
 
