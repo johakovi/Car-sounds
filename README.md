@@ -20,7 +20,7 @@ Website: https://github.com/johakovi/
 | 1. **(FL) Front left** audio source and one meter from the car<br>2. **(FR) Front right** audio source and one meter from the car<br>3. **(RL) Rear left** audio source and one meter from the car<br>4. **(RR) Rear right** audio source and one meter from the car<br>5. **(FC) Front center** audio source and one meter from the car<br>6. **(RC) Rear center** audio source and one meter from the car<br>7. **(U) Under the bonnet** audio source | <img width="400" alt="Auto%20%C3%A4%C3%A4ni" src="https://github.com/user-attachments/assets/7f260538-7bc3-4e80-80a0-2fb2c9dacbfb" /> |
 
 ## Cars list
-- [General sounds](https://github.com/johakovi/Engine-sounds/tree/main#general-sounds)
+- [General sounds](https://github.com/johakovi/Car-sounds/tree/main#general-sounds)
 - [Mini Cooper S Clubman (N14 engine)](https://github.com/johakovi/Engine-sounds/tree/main#mini-cooper-s-clubman-n14-engine)
 - BMW 3-series (Diesel) (SOON)
 - Suzuki Alto (Gasoline) (SOON)
