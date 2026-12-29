@@ -21,7 +21,7 @@ Website: https://github.com/johakovi/
 
 ## Cars list
 - [General sounds](https://github.com/johakovi/Car-sounds/tree/main#general-sounds)
-- [Mini Cooper S Clubman (N14 engine)](https://github.com/johakovi/Engine-sounds/tree/main#mini-cooper-s-clubman-n14-engine)
+- [Mini Cooper S Clubman (N14 engine)](https://github.com/johakovi/Car-sounds/tree/main#mini-cooper-s-clubman-n14-engine)
 - BMW 3-series (Diesel) (SOON)
 - Suzuki Alto (Gasoline) (SOON)
 
