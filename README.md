@@ -43,11 +43,12 @@ Engine sounds ([soundpack](https://github.com/johakovi/Engine-sounds/releases/ta
 
 
 Other sounds:
-- Closing door from inside (SOON)
+- [Closing door from inside](https://github.com/johakovi/Car-sounds/raw/main/Sounds/Mini%20R55/Other%20sounds/Closing_door(inside).mp3)
+- [Closing door from inside](https://github.com/johakovi/Car-sounds/raw/main/Sounds/Mini%20R55/Other%20sounds/Closing_door_(inside)(with_window).m4a)
 - Closing door from outside (SOON)
-- Opening door from inside (SOON)
+- [Opening door from inside](https://github.com/johakovi/Car-sounds/raw/main/Sounds/Mini%20R55/Other%20sounds/Opening_door_(inside).m4a)
 - Opening door from outside (SOON)
-- Chime (Gong) (SOON)
+- [Chime (Gong)](https://github.com/johakovi/Car-sounds/raw/main/Sounds/Mini%20R55/Other%20sounds/Chime_(gong).m4a)
 
 
 _____________________________________________
