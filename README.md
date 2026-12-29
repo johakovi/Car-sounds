@@ -1,9 +1,9 @@
-# Engine-sounds
+# Car sounds
 
 ### Use of this material are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 
 
-This repository is library of different car engines sounds, that can be used for game asset.
+This repository is library of different car engines and other components sounds, that can be used for game asset.
 This is free to use for hobby or commercial purposes. [Donating](https://ko-fi.com/johakovi/tip) to this project, will help recording different cars (example renting them) and don't forget to add message for what would you want to get sounds from.
 
 
